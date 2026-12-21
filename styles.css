@@ -636,3 +636,4 @@ header h1 .accent { white-space: nowrap; }
 #publications .authors { margin-bottom: 6px; font-weight: 400; color: var(--text-dim); line-height: 1.6; }
 #publications .authors strong { color: var(--text-main); font-weight: 600; }
 #publications .pub-venue { font-size: 0.9rem; font-style: italic; color: var(--text-muted); }
+#publications .pub-note { font-size: 0.82rem; color: var(--text-muted); margin-top: 12px; }
